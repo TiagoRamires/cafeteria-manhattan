@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.background{
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* topo */
+.topo{
+    width: 100%;
+    height: 12vh;
+    position: fixed;
+    z-index: 1;
+    background-color: #604829;
+}
+.topo img{
+    width: 105px;
+    position: relative;
+    left: 15%;
+    top: 5px;
+}
+.topo div{
+    position: absolute;
+    top: 40%;
+    right: 15%;
+}
+.topo a{
+    color: #c4a47c;
+    font-size: 18px;
+    font-weight: 650;
+    text-shadow: 3px 5px 3px #000;
+    font-family: "Oswaldo", sans-serif;
+    padding: 0 7px;
+}
+
+/* banner */
+.background-topo{
+    background-image: url(assets/parallax-imagem1.png);
+    height: 100vh;
+}
+.background-topo h1{
+    position: absolute;
+    color: #fff;
+    top: 45%;
+    right: 0;
+    left: 0;
+    text-align: center;
+    font-family: "Fraunces", sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    text-shadow: 3px 5px 3px #000;
+}
+
+/* Informações */
+.section-text{
+    font-size: 16px;
+    padding: 80px 0;
+    text-align: center;
+    color: #666;
+    line-height: 37px;
+}
+
+.section-text h2{
+    color: #c4a47c;
+    font-family: "Oswald", sans-serif;
+    font-size: 22px;
+    margin-bottom: 28px;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+.section-text p{
+    font-family: "Lato", sans-serif;
+    max-width: 1024px;
+    padding: 0px 20px;
+    margin: 0 auto;
+    line-height: 35px;
+}
+
+.section-img-2{
+    background-image: url(assets/parallax-imagem2.jpg);
+    height: 50vh;
+}
+.section-img-3{
+    background-image: url(assets/parallax-imagem3.jpg);
+    height: 50vh;
+}
+
+.section-img-2 h3, .section-img-3 h3{
+    width: 500px;
+    font-family: "Fraunces", sans-serif;
+    font-size: 24px;
+    background-color: #604829;
+    font-style: italic;
+    color: #fff;
+    position: absolute;
+    padding: 10px;
+    top: 45%;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+/*contato*/
+.section-img-4{
+    background-image: url(assets/parallax-imagem4.png);
+    height: 100vh;
+}
+
+.section-img-4 h2{
+    position: absolute;
+    font-family: "Oswald",sans-serif;
+    background-color: #604829;
+    color: #fff;
+    font-size: 24px;
+    width: 500px;
+    padding: 10px;
+    top: 10%;
+    right: 0;
+    left: 0;
+    text-align: center;
+    margin: 0 auto;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+.section-img-4 iframe{
+    position: absolute;
+    max-width: 1024px;
+    top: 24%;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+
+.box-contato{
+    position:absolute;
+    width: 500px;
+    background-color: #604829;
+    font-family: "Oswald", sans-serif;
+    font-size: 18px;
+    color: #fff;
+    bottom: 10%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    text-align: center;
+    padding: 10px ;
+    text-shadow: 3px 4px 4px #000;
+}
+
+/* horarios */
+.section-img-5{
+    background-image: url(assets/cafeteria.jpg);
+    height: 85vh;
+}
+.section-img-5 h2{
+    position: absolute;
+    font-family: "Oswald", sans-serif;
+    font-size: 20px;
+    top: 20%;
+    margin: 0 auto;
+    text-align: center;
+    color: #fff;
+    left: 0;
+    right: 0;
+    letter-spacing: 8px;
+    font-weight: 400;
+}
+.section-img-5 ul{
+    position: absolute;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #fff;
+    bottom: 20%;
+    right: 0;
+    left: 0;
+    font-family: "Oswald", sans-serif;
+    list-style: none;
+}
+.section-img-5 ul li{
+    position: relative;
+}
+.section-img-5 li h3{
+    margin-bottom: 20px;
+}
+.section-img-5 div{
+    width: 70%;
+    height: 1px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    background-color: #acacac;
+}
+.section-img-5 li .txt-marrom{
+    color: #c4a47c;
+}
+.section-img-5 li p{
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-family: "Oswald",sans-serif;
+    font-weight: 700;
+    color: #acacac;
+}
+
+/*rodape*/
+.rodape{
+    background-color: #000;
+    color: #fff;
+    padding: 20px 0;
+    font-size: 16px;
+    font-family: "Lato",sans-serif;
+    position: relative;
+    text-align: center;
+    line-height: 30px;
+}
+.rodape .seta{
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    bottom: 75px;
+    right: 50px;
+}
+.rodape span{
+    color: #c4a47c;
+}
